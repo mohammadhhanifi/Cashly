@@ -1,9 +1,8 @@
 import { Component } from '@angular/core';
-import { Sidebar } from '../sidebar/sidebar';
+import { Sidebar } from '../../sidebar/ui/sidebar';
 import { RouterOutlet } from '@angular/router';
 import { HlmSidebarImports } from '@spartan-ng/helm/sidebar';
-import { PageHeader } from '../page-header/page-header';
-
+import { PageHeader } from '../../page-header/ui/page-header';
 
 @Component({
   imports: [Sidebar, RouterOutlet, HlmSidebarImports, PageHeader],

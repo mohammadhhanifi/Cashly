@@ -1,7 +1,6 @@
 import { Routes } from '@angular/router';
-import { Categories } from './pages/categories/categories';
-import { MainLayout } from './shared/layout/main-layout/main-layout';
-import { Transactions } from './pages/transactions/transactions';
+import { Categories } from './pages/categories/ui/categories';
+import { Transactions } from './pages/transactions/ui/transactions';
 
 export const routes: Routes = [
   { path: 'categories', component: Categories },

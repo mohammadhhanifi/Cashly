@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { MainLayout } from './shared/layout/main-layout/main-layout';
+import { MainLayout } from './shared/layout/main-layout/ui/main-layout';
 
 @Component({
   selector: 'app-root',
