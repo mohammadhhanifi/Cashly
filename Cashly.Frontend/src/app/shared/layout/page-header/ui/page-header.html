@@ -10,13 +10,13 @@
   </div>
 
   <div class="w-full flex items-center justify-end gap-sp-16">
-    <ng-icon name="matNotificationsOutline" size="1.7rem"
-     class="hover:text-primary cursor-pointer">
-     </ng-icon>
+    <ng-icon [name]="" size="1.7rem" class="hover:text-primary cursor-pointer">
+    </ng-icon>
 
-     <!-- Change theme button -->
-    <button hlmBtn class="text-text-secondary w-sp-48 rounded-full">
-      <ng-icon name="matLightModeOutline" size="1.5rem"></ng-icon>
+    <!-- Theme change button -->
+    <button hlmBtn (click)="themeService.toggle()" class="text-text-secondary w-sp-48 h-sp-48 rounded-full">
+      <ng-icon [name]="themeService.publicTheme() === 'dark' ? 'matLightModeOutline' : 'matDarkModeOutline'"
+        size="1.5rem"></ng-icon>
     </button>
 
     <!-- User Avatar -->
