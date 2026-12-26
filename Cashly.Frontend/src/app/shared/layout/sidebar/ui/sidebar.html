@@ -13,7 +13,7 @@
         <li hlmSidebarMenuItem>
           <a hlmSidebarMenuButton [routerLink]="item.url" routerLinkActive #rla="routerLinkActive"
             [routerLinkActiveOptions]="{ exact: item.url === '/' }" [isActive]="rla.isActive"
-            class="h-fit gap-5 px-sp-16 py-sp-12 text-label not-data-[active=true]:hover:bg-primary-light hover:text-primary data-[active=true]:text-text-on-primary ">
+            class="h-fit gap-5 px-sp-16 py-sp-12 text-label not-data-[active=true]:hover:bg-surface-hover hover:text-primary data-[active=true]:text-text-on-primary ">
             <ng-icon [name]="rla.isActive ? item.fillIcon : item.outlineIcon" size="1.5rem" />
             <span>{{ item.title }}</span>
           </a>
@@ -53,7 +53,7 @@
         <li hlmSidebarMenuItem>
           <a hlmSidebarMenuButton [routerLink]="_settings.url" routerLinkActive #rla="routerLinkActive"
             [routerLinkActiveOptions]="{ exact: _settings.url === '/' }" [isActive]="rla.isActive"
-            class="gap-5 px-sp-16 py-sp-12 text-label h-fit not-data-[active=true]:hover:bg-primary-light data-[active=true]:text-text-on-primary hover:text-primary">
+            class="gap-5 px-sp-16 py-sp-12 text-label h-fit not-data-[active=true]:hover:bg-sur data-[active=true]:text-text-on-primary hover:text-primary">
             <ng-icon [name]="rla.isActive ? _settings.fillIcon : _settings.outlineIcon" size="1.5rem" />
             <span>{{ _settings.title }}</span>
           </a>

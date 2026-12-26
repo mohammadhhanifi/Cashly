@@ -11,9 +11,9 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         cashlyPrimary:
-          'bg-primary border-border text-text-on-primary hover:cursor-pointer hover:bg-primary-light rounded-md',
+          'bg-primary border-border text-text-on-primary hover:cursor-pointer hover:bg-surface-hover rounded-md',
         cashlyDefault:
-          'bg-surface border-border text-text-primary w-fit hover:cursor-pointer hover:bg-primary-light rounded-md',
+          'bg-surface border-border text-text-primary w-fit hover:cursor-pointer hover:bg-surface-hover rounded-md',
         default: 'bg-primary text-primary-foreground hover:bg-primary/80',
         outline:
           'border-border bg-background hover:bg-muted hover:text-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 aria-expanded:bg-muted aria-expanded:text-foreground',
